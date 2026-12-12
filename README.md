@@ -1,10 +1,8 @@
 # Hi 👋, I'm Nagesh Mane
 
-\<h3 align="center">Java Full Stack Software Developer | React.js | Spring Boot | Backend Development\</h3>
+\<h3 align="center">Java Full Stack Software Developer | React.js | Spring Boot\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00C2FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&color=00C2FF\&center=true\&vCenter=true\&width=700\&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Always+Learning+and+Building)" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00C2FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&color=00C2FF\&center=true\&vCenter=true\&width=700\&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Always+Learning+and+Building)" /> \</p>
 
 ---
 
@@ -25,17 +23,7 @@
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/nageshmane/](https://www.linkedin.com/in/nageshmane/)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/nagesh5454](https://github.com/nagesh5454)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" />
-&#x20; \</a>
-&#x20; \<a href="[https://portfolio-website-1cfx.vercel.app/](https://portfolio-website-1cfx.vercel.app/)" target="\_blank">
-&#x20;   \<img src="[https://cdn-icons-png.flaticon.com/512/1006/1006771.png](https://cdn-icons-png.flaticon.com/512/1006/1006771.png)" height="40" />
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/nageshmane/](https://www.linkedin.com/in/nageshmane/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />   \</a>   \<a href="[https://github.com/nagesh5454](https://github.com/nagesh5454)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" />   \</a>   \<a href="[https://portfolio-website-1cfx.vercel.app/](https://portfolio-website-1cfx.vercel.app/)" target="\_blank">     \<img src="[https://cdn-icons-png.flaticon.com/512/1006/1006771.png](https://cdn-icons-png.flaticon.com/512/1006/1006771.png)" height="40" />   \</a> \</p>
 
 ---
 
@@ -43,11 +31,15 @@
 
 ### ☕ Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,js,ts](https://skillicons.dev/icons?i=java,js,ts)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts](https://skillicons.dev/icons?i=java,js,ts)" />
+\</p>
 
 ### ⚙️ Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express](https://skillicons.dev/icons?i=spring,nodejs,express)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express](https://skillicons.dev/icons?i=spring,nodejs,express)" />
+\</p>
 
 - Core Java
 - OOP Concepts
@@ -66,7 +58,9 @@
 
 ### 🎨 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,bootstrap](https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,bootstrap)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,bootstrap](https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,bootstrap)" />
+\</p>
 
 - React.js
 - Next.js
@@ -95,9 +89,7 @@
 
 ### ☁️ Cloud, DevOps & Deployment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions)" /> \</p>
 
 - AWS (EC2, S3, IAM)
 - Docker
@@ -179,6 +171,4 @@
 
 > "Code. Learn. Build. Improve. Repeat."
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=nagesh5454&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=nagesh5454\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=nagesh5454&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=nagesh5454\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>

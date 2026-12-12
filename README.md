@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Nagesh Mane</h1>
-
-<h3 align="center">Java Full Stack Software Developer | Java • Spring Boot • React.js</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00C2FF&height=250&section=header&text=Hi%2C%20I'm%20Nagesh%20Mane&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Full%20Stack%20Software%20Developer%20%7C%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20React.js&descAlignY=57&descSize=18" alt="Hi, I'm Nagesh Mane - Java Full Stack Software Developer | Java • Spring Boot • React.js" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&color=00C2FF&center=true&vCenter=true&width=750&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Code+Learn+Build+Repeat" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nageshmane/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-website-1cfx.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-site-three-nu-80.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:nageshmane400@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=nageshmane400&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -102,7 +102,7 @@ I'm a software developer from **Pune, Maharashtra, India**, passionate about bui
 
 - 📧 Email: [nageshmane400@gmail.com](mailto:nageshmane400@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/nageshmane](https://www.linkedin.com/in/nageshmane/)
-- 🌐 Portfolio: [portfolio-website-1cfx.vercel.app](https://portfolio-website-1cfx.vercel.app/)
+- 🌐 Portfolio: [portfolio-site-three-nu-80.vercel.app](https://portfolio-site-three-nu-80.vercel.app/)
 - 🐙 GitHub: [github.com/nageshmane400](https://github.com/nageshmane400)
 - 📍 Pune, Maharashtra, India
 

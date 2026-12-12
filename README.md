@@ -1,29 +1,41 @@
 # Hi 👋, I'm Nagesh Mane
 
-\<h3 align="center">Java Full Stack Software Developer | React.js | Spring Boot\</h3>
+\<h3 align="center">Java Full Stack Software Developer | Java | Spring Boot | React.js\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00C2FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&color=00C2FF\&center=true\&vCenter=true\&width=700\&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Always+Learning+and+Building)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00C2FF&center=true&vCenter=true&width=750&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Code+Learn+Build+Repeat](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&color=00C2FF\&center=true\&vCenter=true\&width=750\&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Building+Scalable+Web+Applications;REST+APIs+%7C+Microservices+%7C+Cloud;Code+Learn+Build+Repeat)" />
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-- 👨‍💻 Currently working as a **Software Developer**.
-- 💻 Focused on **Java Full Stack Development**.
-- ☕ Working with Java, Spring Boot, REST APIs and backend development.
-- 🌐 Experienced in building responsive frontend applications using React.js and Next.js.
-- 🗄️ Interested in database design, optimization and scalable architectures.
-- 🔐 Exploring Spring Security, JWT Authentication and Microservices.
-- ☁️ Learning AWS, Docker, CI/CD and cloud deployment.
-- ⚡ Passionate about building scalable, maintainable and high-performance applications.
+- 👨‍💻 Software Developer passionate about Full Stack Development.
+- ☕ Focused on Java, Spring Boot and Backend Engineering.
+- 🌐 Building responsive applications using React.js and Next.js.
+- 🔗 Interested in REST API development and Microservices Architecture.
+- 🗄️ Working with relational and NoSQL databases.
+- 🔐 Exploring Spring Security, JWT Authentication and application security.
+- ☁️ Learning AWS, Docker and CI/CD for application deployment.
+- ⚡ Interested in scalable systems, clean code and software architecture.
 - 📍 Pune, Maharashtra, India.
-- 📫 Email: [**nageshmane400@gmail.com**](mailto\:nageshmane400@gmail.com)
+- 📫 Email: [nageshmane400@gmail.com](mailto\:nageshmane400@gmail.com)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/nageshmane/](https://www.linkedin.com/in/nageshmane/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />   \</a>   \<a href="[https://github.com/nagesh5454](https://github.com/nagesh5454)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" />   \</a>   \<a href="[https://portfolio-website-1cfx.vercel.app/](https://portfolio-website-1cfx.vercel.app/)" target="\_blank">     \<img src="[https://cdn-icons-png.flaticon.com/512/1006/1006771.png](https://cdn-icons-png.flaticon.com/512/1006/1006771.png)" height="40" />   \</a> \</p>
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/nageshmane/](https://www.linkedin.com/in/nageshmane/)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/nagesh5454](https://github.com/nagesh5454)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" />
+&#x20; \</a>
+&#x20; \<a href="[https://portfolio-website-1cfx.vercel.app/](https://portfolio-website-1cfx.vercel.app/)" target="\_blank">
+&#x20;   \<img src="[https://cdn-icons-png.flaticon.com/512/1006/1006771.png](https://cdn-icons-png.flaticon.com/512/1006/1006771.png)" height="40" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -35,26 +47,32 @@
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts](https://skillicons.dev/icons?i=java,js,ts)" />
 \</p>
 
+- Core Java
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- Multithreading
+- Java 8+ Features
+- Lambda Expressions
+- Stream API
+
 ### ⚙️ Backend Development
 
 \<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express](https://skillicons.dev/icons?i=spring,nodejs,express)" />
 \</p>
 
-- Core Java
-- OOP Concepts
-- Collections Framework
-- Exception Handling
-- Multithreading
-- Java 8+ Features (Streams, Lambda Expressions)
+- Java
 - Spring Boot
 - Spring MVC
 - Spring Data JPA
-- Hibernate / ORM
+- Hibernate
 - Spring Security
-- RESTful APIs
+- RESTful API Development
 - JWT Authentication
 - Microservices Architecture
+- Node.js
+- Express.js
 
 ### 🎨 Frontend Development
 
@@ -67,7 +85,8 @@
 - JavaScript (ES6+)
 - TypeScript
 - Redux Toolkit
-- HTML5 & CSS3
+- HTML5
+- CSS3
 - Tailwind CSS
 - Bootstrap
 - Responsive Web Design
@@ -84,20 +103,24 @@
 - Redis
 - Database Design
 - SQL Queries
-- Joins, Indexing & Optimization
+- Joins and Subqueries
+- Indexing and Query Optimization
 - JPA / Hibernate
 
 ### ☁️ Cloud, DevOps & Deployment
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions)" />
+\</p>
 
 - AWS (EC2, S3, IAM)
 - Docker
-- CI/CD Fundamentals
 - Linux
 - Nginx
-- Application Deployment
+- CI/CD Pipelines
 - GitHub Actions
+- Application Deployment
+- Cloud Fundamentals
 
 ### 🛠️ Development Tools
 
@@ -106,9 +129,10 @@
 \</p>
 
 - IntelliJ IDEA
-- VS Code
+- Visual Studio Code
 - Postman
-- Git & GitHub
+- Git
+- GitHub
 - Maven
 - Gradle
 - Figma
@@ -118,8 +142,9 @@
 - JUnit 5
 - Mockito
 - Unit Testing
-- API Testing
 - Integration Testing
+- REST API Testing
+- Postman
 
 ---
 
@@ -127,13 +152,19 @@
 
 ### 🎓 ClassWave – Learning Management System
 
+A web-based learning management platform designed to manage courses, instructors and student learning progress.
+
+**Key Features:**
+
 - Course enrollment and progress tracking.
 - Instructor dashboard for managing courses.
 - User authentication and authorization.
 - Responsive user interface.
 - Redux Toolkit for state management.
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB, Redux Toolkit.
+**Technologies:**
+
+React.js | Node.js | Express.js | MongoDB | Redux Toolkit
 
 🔗 [Live Demo](https://lms-gtai.onrender.com/) | [GitHub Repository](https://github.com/nagesh5454/LMS)
 
@@ -141,13 +172,14 @@
 
 ## 🧠 Currently Learning
 
-- Advanced Java & Spring Boot
-- Spring Security and JWT
+- Advanced Java Programming
+- Spring Boot and Spring Security
 - Microservices Architecture
 - System Design and Design Patterns
-- Advanced SQL and Database Optimization
+- Database Optimization
 - AWS Cloud Services
-- Docker and CI/CD Pipelines
+- Docker and Containerization
+- CI/CD and Deployment
 - Scalable Backend Architecture
 
 ---
@@ -161,7 +193,7 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nagesh5454&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=nagesh5454\&show_icons=true\&theme=tokyonight)" height="180em" />   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=nagesh5454&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=nagesh5454\&theme=tokyonight)" height="180em" /> \</p>
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=nagesh5454&show_icons=true&theme=tokyonight&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=nagesh5454\&show_icons=true\&theme=tokyonight\&include_all_commits=true)" />   \<img height="180em" src="[https://github-readme-streak-stats.herokuapp.com/?user=nagesh5454&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=nagesh5454\&theme=tokyonight)" /> \</p>
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nagesh5454&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=nagesh5454\&layout=compact\&theme=tokyonight)" /> \</p>
 
@@ -169,6 +201,10 @@
 
 ## ✨ Developer Mindset
 
-> "Code. Learn. Build. Improve. Repeat."
+\<p align="center">
+&#x20; \<b>"Code. Learn. Build. Improve. Repeat."\</b>
+\</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=nagesh5454&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=nagesh5454\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=nagesh5454&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=nagesh5454\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>

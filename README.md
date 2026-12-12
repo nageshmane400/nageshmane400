@@ -38,35 +38,43 @@ I'm a software developer from **Pune, Maharashtra, India**, passionate about bui
 
 ## 💻 Tech Stack
 
-### ☕ Languages
+<table align="center">
+  <tr>
+    <td valign="top" align="center">
+      <b>☕ Languages</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=java,js,ts&perline=4" alt="☕ Languages" />
+    </td>
+    <td valign="top" align="center">
+      <b>⚙️ Backend</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven,gradle&perline=4" alt="⚙️ Backend" />
+    </td>
+    <td valign="top" align="center">
+      <b>🗄️ Database</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=4" alt="🗄️ Database" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <b>🚀 Frontend</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,html,css&perline=4" alt="🚀 Frontend" />
+    </td>
+    <td valign="top" align="center">
+      <b>☁️ Cloud and DevOps</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions&perline=4" alt="☁️ Cloud and DevOps" />
+    </td>
+    <td valign="top" align="center">
+      <b>🛠️ Tools</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,figma&perline=4" alt="🛠️ Tools" />
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=java,js,ts&perline=8" alt="Languages" />
-
-### ⚙️ Backend
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven,gradle&perline=8" alt="Backend" />
-
-### 🚀 Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,tailwind,bootstrap,html,css,js&perline=9" alt="Frontend" />
-
-### 🗄️ Database
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=8" alt="Database" />
-
-### ☁️ Cloud and DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions&perline=8" alt="Cloud and DevOps" />
-
-### 🛠️ Tools and Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,figma&perline=8" alt="Tools and Platforms" />
-
-### 🧪 Testing
-
-<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
-<img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+<p align="center">
+  <b>🧪 Testing:</b>
+  <img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+  <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
 ---
 

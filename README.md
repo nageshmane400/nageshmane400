@@ -15,10 +15,7 @@
 
 <p align="center">
   <a href="#-about-me">About</a> •
-  <a href="#-full-stack-development">Full Stack</a> •
   <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#-featured-project">Project</a> •
-  <a href="#-currently-learning">Learning</a> •
   <a href="#-github-statistics">Stats</a> •
   <a href="#-contact">Contact</a>
 </p>
@@ -36,31 +33,6 @@ I'm a software developer from **Pune, Maharashtra, India**, passionate about bui
 - 🔐 Exploring Spring Security, JWT authentication and application security
 - ☁️ Learning AWS, Docker and CI/CD for deployment
 - ⚡ Interested in scalable systems, clean code and software architecture
-
----
-
-## 🧩 Full Stack Development
-
-Full stack development means owning a feature end to end: designing the UI, building the API behind it, modelling the data, securing it and shipping it. This is how I approach each layer.
-
-| Layer | What I work on | Tools |
-| :--- | :--- | :--- |
-| 🎨 **Frontend** | Responsive, component-based interfaces with client-side state management | React.js, Next.js, Redux Toolkit, TypeScript, Tailwind CSS |
-| ⚙️ **Backend** | REST APIs, business logic, layered architecture and microservices | Java, Spring Boot, Spring MVC, Node.js, Express.js |
-| 🔐 **Security** | Authentication, authorization and protected endpoints | Spring Security, JWT |
-| 🗄️ **Database** | Schema design, queries, indexing and ORM mapping | MySQL, PostgreSQL, MongoDB, Redis, JPA / Hibernate |
-| 🧪 **Testing** | Unit, integration and API testing | JUnit 5, Mockito, Postman |
-| ☁️ **Deployment** | Containerizing, automating builds and hosting | Docker, AWS (EC2, S3, IAM), Nginx, GitHub Actions |
-
-### How the pieces fit together
-
-```mermaid
-flowchart LR
-    A["React / Next.js UI"] -->|"REST + JWT"| B["Spring Boot API"]
-    B --> C[("MySQL / PostgreSQL")]
-    B --> D[("MongoDB / Redis")]
-    B --> E["Docker + AWS"]
-```
 
 ---
 
@@ -95,40 +67,6 @@ flowchart LR
 <img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
 <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-
----
-
-## 📌 Featured Project
-
-### 🎓 ClassWave – Learning Management System
-
-A web-based learning management platform for managing courses, instructors and student learning progress.
-
-**Key features**
-
-- Course enrollment and progress tracking
-- Instructor dashboard for managing courses
-- User authentication and authorization
-- Responsive user interface
-- Redux Toolkit for state management
-
-**Technologies:** React.js • Node.js • Express.js • MongoDB • Redux Toolkit
-
-🔗 [Live Demo](https://lms-gtai.onrender.com/) | 💻 [GitHub Repository](https://github.com/nageshmane400/LMS)
-
----
-
-## 🧠 Currently Learning
-
-- Advanced Java programming
-- Spring Boot and Spring Security
-- Microservices architecture
-- System design and design patterns
-- Database optimization
-- AWS cloud services
-- Docker and containerization
-- CI/CD and deployment
-- Scalable backend architecture
 
 ---
 

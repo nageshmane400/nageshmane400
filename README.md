@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/nageshmane/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://portfolio-website-1cfx.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:nageshmane400@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nagesh5454&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=nageshmane400&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@ A web-based learning management platform for managing courses, instructors and s
 
 **Technologies:** React.js • Node.js • Express.js • MongoDB • Redux Toolkit
 
-🔗 [Live Demo](https://lms-gtai.onrender.com/) | 💻 [GitHub Repository](https://github.com/nagesh5454/LMS)
+🔗 [Live Demo](https://lms-gtai.onrender.com/) | 💻 [GitHub Repository](https://github.com/nageshmane400/LMS)
 
 ---
 
@@ -142,12 +142,12 @@ A web-based learning management platform for managing courses, instructors and s
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nagesh5454&show_icons=true&theme=tokyonight&include_all_commits=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=nagesh5454&theme=tokyonight" alt="GitHub Streak" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nageshmane400&show_icons=true&theme=tokyonight&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=nageshmane400&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagesh5454&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nageshmane400&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
@@ -157,7 +157,7 @@ A web-based learning management platform for managing courses, instructors and s
 - 📧 Email: [nageshmane400@gmail.com](mailto:nageshmane400@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/nageshmane](https://www.linkedin.com/in/nageshmane/)
 - 🌐 Portfolio: [portfolio-website-1cfx.vercel.app](https://portfolio-website-1cfx.vercel.app/)
-- 🐙 GitHub: [github.com/nagesh5454](https://github.com/nagesh5454)
+- 🐙 GitHub: [github.com/nageshmane400](https://github.com/nageshmane400)
 - 📍 Pune, Maharashtra, India
 
 ---
